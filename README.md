@@ -1,3 +1,13 @@
+# DSA Lab Grader
+
+Automated grader built while TAing an Algorithms and Data Structures course (CES-11 at ITA). It compiles and runs students' C++ lab submissions against test cases, classifies errors, extracts text from PDF reports, and can call the Gemini API for detailed code review ("bronco detection"). The lab-specific configuration is isolated in `src/dados_lab.py`, so the same pipeline adapts to new labs.
+
+**Tech stack:** Python, g++, Google Generative AI (Gemini), pdfplumber, python-dotenv.
+
+> Detailed documentation below is in Portuguese.
+
+---
+
 # Sistema de Correção Automática de Laboratórios
 
 Sistema automatizado para correção de laboratórios de programação em C++. Este sistema compila, executa e avalia o código dos alunos, gerando logs detalhados de correção e detectando problemas comuns.
